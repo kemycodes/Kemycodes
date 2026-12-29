@@ -1,24 +1,30 @@
-![Hello, I'm Kemy! Um gatinho de fones programa em um notebook lilás.](./banner.png)
+![Banner](./banner.png)
 
 # Oi, eu sou a Kemy! 💜
 
-Sou a Kemelly Gomes, estudante de Análise e Desenvolvimento de Sistemas. Gosto de descobrir como as coisas funcionam por trás da tela e de desenhar o que aparece nela.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 
-## 🌱 O que estou aprendendo
+💻 Explorando o universo da programação e do desenvolvimento web.
 
-- **Python** · Estou praticando lógica de programação com problemas do meu dia a dia.
-- **HTML** · Estou aprendendo a organizar o conteúdo de uma página.
-- **UI/UX Design** · Estou explorando como cores, tipografia e espaçamento ajudam a guiar a leitura.
+🎨 Apaixonada por design, tecnologia e criatividade.
 
-## 🐍 Do Portugol pro Python
+## 🌱 Atualmente estudando
 
-Um dos meus primeiros exercícios em Portugol compara quantas horas planejei estudar com quantas estudei de verdade. Usei condicionais para mostrar uma mensagem diferente em cada situação.
+<img src="https://skillicons.dev/icons?i=python,html" />
 
-Meu próximo desafio é refazer esse exercício em Python e testar os três casos.
+- Lógica de programação
+- Python
+- HTML5
+- UI/UX Design
 
-- [ ] Ainda faltam horas de estudo.
-- [ ] Cumpri a meta certinho.
-- [ ] Estudei além do planejado.
+## 🛠️ Ferramentas
+
+<img src="https://skillicons.dev/icons?i=vscode,github,linux" />
+
+## ☕ Sobre mim
+
+Entre códigos, pixels e criatividade, estou construindo
+minha jornada na tecnologia.
 
 ---
 
